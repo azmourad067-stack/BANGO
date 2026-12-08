@@ -17,3 +17,7 @@ first_seen,last_seen,sport,competition,event_id,match,start,pick,bookmaker,odds,
 2026-12-05T18:22:32Z,2026-12-05T18:22:32Z,football,Serie A - Italy,11e1b8546651036ec5c70eb8e91bb622,Frosinone – Inter Milan,2026-12-05T17:01:00Z,Inter Milan,Winamax (FR),34.0,30.493,0.115,0.115,1
 2026-12-06T22:58:37Z,2026-12-06T22:58:37Z,basket,NBA,98ce6561f79a35dda6053e2004aa78fc,Utah Jazz – Milwaukee Bucks,2026-12-06T22:12:00Z,Milwaukee Bucks,PMU (FR),2.08,1.983,0.0489,0.0489,1
 2026-12-07T23:13:43Z,2026-12-07T23:13:43Z,football,UEFA Champions League,30e99708798a975dc6d3c7ae8f72062f,PSV Eindhoven – Atlético Madrid,2026-12-09T20:00:00Z,PSV Eindhoven,Betclic (FR),3.45,3.443,0.002,0.002,1
+2026-12-08T21:32:33Z,2026-12-08T21:32:33Z,football,UEFA Champions League,87632464088d5ba058a6778feb2dc1a7,Bayern Munich – Slavia Praha,2026-12-08T20:00:00Z,Slavia Praha,Betclic (FR),1.38,1.315,0.0492,0.0492,1
+2026-12-08T21:32:33Z,2026-12-08T21:32:33Z,football,UEFA Champions League,afc6d69dfe736e86d3cab235f91c2c27,Manchester United – RB Leipzig,2026-12-08T20:01:00Z,Match nul,Betclic (FR),2.13,2.101,0.0139,0.0139,1
+2026-12-08T21:32:33Z,2026-12-08T21:32:33Z,football,UEFA Champions League,be2b45def43d95fa2344420b4290e22c,Napoli – Club Brugge,2026-12-08T20:01:00Z,Match nul,Betclic (FR),2.17,2.037,0.0652,0.0652,1
+2026-12-08T21:32:33Z,2026-12-08T21:32:33Z,football,UEFA Champions League,c9c3058395e023c35505d79c505f7c23,AS Roma – Sporting Lisbon,2026-12-08T20:01:00Z,Match nul,Betclic (FR),2.2,2.185,0.007,0.007,1
