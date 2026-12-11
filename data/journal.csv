@@ -23,3 +23,5 @@ first_seen,last_seen,sport,competition,event_id,match,start,pick,bookmaker,odds,
 2026-12-08T21:32:33Z,2026-12-08T21:32:33Z,football,UEFA Champions League,c9c3058395e023c35505d79c505f7c23,AS Roma – Sporting Lisbon,2026-12-08T20:01:00Z,Match nul,Betclic (FR),2.2,2.185,0.007,0.007,1
 2026-12-09T02:11:50Z,2026-12-09T02:11:50Z,football,UEFA Champions League,1acb765b628f5ee04071df556d5fe842,LASK – Fenerbahce,2026-12-09T20:00:00Z,Match nul,Betclic (FR),4.05,4.017,0.0082,0.0082,1
 2026-12-10T00:19:21Z,2026-12-10T06:28:26Z,football,EPL,df7807df6be2c01cc46b590122c1cd7c,Coventry City – Aston Villa,2026-12-13T16:30:00Z,Match nul,Winamax (FR),3.6,3.55,0.0071,0.014,2
+2026-12-11T02:51:26Z,2026-12-11T02:51:26Z,basket,NBA,b7805ab7469f9b223ebcc6617187b894,Brooklyn Nets – New Orleans Pelicans,2026-12-11T00:41:00Z,Brooklyn Nets,PMU (FR),1.63,1.402,0.1624,0.1624,1
+2026-12-11T02:51:26Z,2026-12-11T02:51:26Z,basket,NBA,88c22bc043ecfdd25c812ef826078964,Phoenix Suns – Oklahoma City Thunder,2026-12-11T02:12:00Z,Phoenix Suns,PMU (FR),3.45,3.294,0.0473,0.0473,1
