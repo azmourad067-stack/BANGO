@@ -36,4 +36,6 @@ first_seen,last_seen,sport,competition,event_id,match,start,pick,bookmaker,odds,
 2026-12-20T15:25:34Z,2026-12-20T15:25:34Z,football,Bundesliga - Germany,ee0009f28c6f14f1b2a19ced97417757,SC Freiburg – VfB Stuttgart,2026-12-20T14:30:00Z,VfB Stuttgart,Betclic (FR),9.0,8.44,0.0663,0.0663,1
 2026-12-22T17:09:39Z,2026-12-22T17:09:39Z,basket,Basketball Euroleague,7d7ff9b58a987edf730a121291b703f5,Beşiktaş J.K. – Fenerbahce SK,2026-12-22T17:01:00Z,Beşiktaş J.K.,PMU (FR),3.9,3.322,0.1739,0.1739,1
 2026-12-25T21:40:55Z,2026-12-25T21:40:55Z,basket,NBA,2b7218aa25cf98318a40e6f2469a5c5d,Minnesota Timberwolves – Oklahoma City Thunder,2026-12-26T01:00:00Z,Oklahoma City Thunder,Betclic (FR),2.55,2.547,0.0014,0.0014,1
-2026-12-25T21:40:55Z,2026-12-25T21:40:55Z,football,Bundesliga - Germany,38448ab1aaedabfeb13ba1a15914897c,1. FC Köln – Borussia Dortmund,2027-01-12T19:30:00Z,1. FC Köln,PMU (FR),3.45,3.389,0.018,0.018,1
+2026-12-25T21:40:55Z,2026-12-26T15:51:23Z,football,Bundesliga - Germany,38448ab1aaedabfeb13ba1a15914897c,1. FC Köln – Borussia Dortmund,2027-01-12T19:30:00Z,1. FC Köln,PMU (FR),3.45,3.389,0.018,0.018,2
+2026-12-26T15:51:23Z,2026-12-26T15:51:23Z,football,EPL,7064340b123ba9c9621fc6e531258efa,Everton – Sunderland,2026-12-26T15:00:00Z,Match nul,Betclic (FR),3.0,2.771,0.0827,0.0827,1
+2026-12-26T15:51:23Z,2026-12-26T15:51:23Z,football,EPL,a9308d139486c3c9767c76add61aada4,Ipswich Town – Brentford,2026-12-26T15:00:00Z,Brentford,Betclic (FR),1.98,1.912,0.0355,0.0355,1
