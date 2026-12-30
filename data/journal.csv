@@ -41,3 +41,4 @@ first_seen,last_seen,sport,competition,event_id,match,start,pick,bookmaker,odds,
 2026-12-26T15:51:23Z,2026-12-26T15:51:23Z,football,EPL,a9308d139486c3c9767c76add61aada4,Ipswich Town – Brentford,2026-12-26T15:00:00Z,Brentford,Betclic (FR),1.98,1.912,0.0355,0.0355,1
 2026-12-26T20:31:26Z,2026-12-26T20:31:26Z,football,EPL,ea74062cacb8d0c5b9267b578f2c63db,Newcastle United – Manchester City,2026-12-26T20:00:00Z,Match nul,Betclic (FR),4.4,3.921,0.122,0.122,1
 2026-12-29T00:48:55Z,2026-12-29T00:48:55Z,basket,NBA,ceaad85f17bd8cb38c3d891b53f18dc7,Toronto Raptors – New Orleans Pelicans,2026-12-29T00:42:00Z,New Orleans Pelicans,Betclic (FR),2.77,2.728,0.0154,0.0154,1
+2026-12-30T22:32:56Z,2026-12-30T22:32:56Z,football,UEFA Champions League,d9e344457caf6a19a49de3e41628d2b2,Viking FK – PSV Eindhoven,2027-01-20T20:00:00Z,PSV Eindhoven,PMU (FR),2.1,2.069,0.0149,0.0149,1
