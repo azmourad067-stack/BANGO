@@ -43,3 +43,5 @@ first_seen,last_seen,sport,competition,event_id,match,start,pick,bookmaker,odds,
 2026-12-29T00:48:55Z,2026-12-29T00:48:55Z,basket,NBA,ceaad85f17bd8cb38c3d891b53f18dc7,Toronto Raptors – New Orleans Pelicans,2026-12-29T00:42:00Z,New Orleans Pelicans,Betclic (FR),2.77,2.728,0.0154,0.0154,1
 2026-12-30T22:32:56Z,2026-12-30T22:32:56Z,football,UEFA Champions League,d9e344457caf6a19a49de3e41628d2b2,Viking FK – PSV Eindhoven,2027-01-20T20:00:00Z,PSV Eindhoven,PMU (FR),2.1,2.069,0.0149,0.0149,1
 2026-12-31T22:20:18Z,2026-12-31T22:20:18Z,football,Serie A - Italy,c56867f3f674ea9250a42bfb53903091,Monza – AC Milan,2027-01-02T19:45:00Z,Monza,PMU (FR),4.7,4.678,0.0048,0.0048,1
+2027-01-01T17:40:49Z,2027-01-01T17:40:49Z,football,Serie A - Italy,19cd4e77eb4b0ccc0a46af26273d2cc6,Fiorentina – Lazio,2027-01-02T14:00:00Z,Fiorentina,PMU (FR),3.5,3.459,0.0118,0.0118,1
+2027-01-01T17:40:49Z,2027-01-01T17:40:49Z,football,Serie A - Italy,548e3a827dcbe0ca258fc8b87c6cf651,AS Roma – Frosinone,2027-01-02T17:00:00Z,Frosinone,PMU (FR),6.1,5.951,0.0251,0.0251,1
